@@ -45,7 +45,7 @@ function ProductRow({ product, onEdit, onDelete }) {
       <td className="py-4 pr-6 pl-4 text-right">
         <div className="inline-flex gap-1">
           <button
-            className="grid size-9 place-items-center rounded-lg text-slate-500 transition hover:bg-brand-100 hover:text-brand-700"
+            className="grid size-9 place-items-center rounded-lg text-slate-500 transition hover:bg-indigo-100 hover:text-indigo-700"
             type="button"
             onClick={() => onEdit(product)}
             aria-label={`Editar ${product.name}`}
@@ -72,7 +72,7 @@ export default function ProductTable({ products, isFiltering, onEdit, onDelete, 
   if (products.length === 0) {
     return (
       <div className="px-6 py-16 text-center">
-        <div className="mx-auto mb-4 grid size-16 place-items-center rounded-2xl bg-brand-100 text-brand-600">
+        <div className="mx-auto mb-4 grid size-16 place-items-center rounded-2xl bg-indigo-100 text-indigo-600">
           <PackageOpen size={30} strokeWidth={1.7} aria-hidden="true" />
         </div>
         <h3 className="font-display text-base font-extrabold text-slate-800">
@@ -85,7 +85,7 @@ export default function ProductTable({ products, isFiltering, onEdit, onDelete, 
         </p>
         {!isFiltering && (
           <button
-            className="mt-5 rounded-xl bg-brand-600 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:-translate-y-0.5 hover:bg-brand-700"
+            className="mt-5 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:-translate-y-0.5 hover:bg-indigo-700"
             type="button"
             onClick={onAdd}
           >

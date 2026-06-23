@@ -8,7 +8,7 @@ export default function Sidebar() {
         href="#inventario"
         aria-label="Stockly, inicio"
       >
-        <span className="grid size-9 place-items-center rounded-xl bg-linear-to-br from-violet-500 to-brand-700 shadow-lg shadow-violet-950/30">
+        <span className="grid size-9 place-items-center rounded-xl bg-linear-to-br from-violet-500 to-indigo-700 shadow-lg shadow-violet-950/30">
           <Layers3 size={21} aria-hidden="true" />
         </span>
         Stockly

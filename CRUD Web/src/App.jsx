@@ -156,7 +156,7 @@ export default function App() {
       <main className="min-h-screen px-4 pt-25 pb-7 md:ml-59 md:px-8 md:pt-10 lg:px-14">
         <header className="flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-center">
           <div>
-            <p className="mb-1 text-[11px] font-extrabold tracking-[0.13em] text-brand-600 uppercase">
+            <p className="mb-1 text-[11px] font-extrabold tracking-[0.13em] text-indigo-600 uppercase">
               Panel de administración
             </p>
             <h1 className="font-display text-3xl font-extrabold tracking-tight text-slate-800 sm:text-4xl">
@@ -167,7 +167,7 @@ export default function App() {
             </p>
           </div>
           <button
-            className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 text-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:-translate-y-0.5 hover:bg-brand-700 sm:w-auto"
+            className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-5 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:-translate-y-0.5 hover:bg-indigo-700 sm:w-auto"
             type="button"
             onClick={openCreateForm}
           >
@@ -259,7 +259,7 @@ export default function App() {
           {isLoading ? (
             <div className="grid min-h-72 place-items-center px-6 py-16 text-center">
               <div>
-                <LoaderCircle className="mx-auto animate-spin text-brand-600" size={34} aria-hidden="true" />
+                <LoaderCircle className="mx-auto animate-spin text-indigo-600" size={34} aria-hidden="true" />
                 <p className="mt-3 text-sm font-semibold text-slate-500">Cargando inventario...</p>
               </div>
             </div>
@@ -271,7 +271,7 @@ export default function App() {
               <h3 className="font-display text-base font-extrabold text-slate-800">Backend no disponible</h3>
               <p className="mx-auto mt-1.5 max-w-md text-sm leading-6 text-slate-500">{loadError}</p>
               <button
-                className="mt-5 inline-flex items-center gap-2 rounded-xl bg-brand-600 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:-translate-y-0.5 hover:bg-brand-700"
+                className="mt-5 inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:-translate-y-0.5 hover:bg-indigo-700"
                 type="button"
                 onClick={retryConnection}
               >

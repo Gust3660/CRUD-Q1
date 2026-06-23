@@ -109,11 +109,11 @@ export default function ProductFormModal({ product, products, onClose, onSave })
         <form onSubmit={handleSubmit} noValidate>
           <header className="flex items-center justify-between border-b border-slate-200 px-5 py-5 sm:px-6">
             <div className="flex items-center gap-3">
-              <span className="grid size-10 place-items-center rounded-xl bg-brand-100 text-brand-600">
+              <span className="grid size-10 place-items-center rounded-xl bg-indigo-100 text-indigo-600">
                 <PackagePlus size={20} aria-hidden="true" />
               </span>
               <div>
-                <p className="text-[10px] font-extrabold tracking-widest text-brand-600 uppercase">Inventario</p>
+                <p className="text-[10px] font-extrabold tracking-widest text-indigo-600 uppercase">Inventario</p>
                 <h2 id="product-modal-title" className="font-display text-xl font-extrabold text-slate-800">
                   {product ? 'Editar producto' : 'Nuevo producto'}
                 </h2>
@@ -258,7 +258,7 @@ export default function ProductFormModal({ product, products, onClose, onSave })
               Cancelar
             </button>
             <button
-              className="inline-flex min-h-10.5 items-center gap-2 rounded-xl bg-brand-600 px-5 text-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:-translate-y-0.5 hover:bg-brand-700 disabled:cursor-wait disabled:opacity-60"
+              className="inline-flex min-h-10.5 items-center gap-2 rounded-xl bg-indigo-600 px-5 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:-translate-y-0.5 hover:bg-indigo-700 disabled:cursor-wait disabled:opacity-60"
               type="submit"
               disabled={isSaving}
             >
